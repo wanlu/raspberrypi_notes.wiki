@@ -4,3 +4,4 @@
 
 [Raspberry Pi fullscreen Epiphany browser display](http://community.spiceworks.com/how_to/show/99700-raspberry-pi-fullscreen-browser-display)
 
+[beta epiphany-browser (Web Browser), comand line auto start?](http://raspberrypi.stackexchange.com/questions/14454/beta-epiphany-browser-web-browser-comand-line-auto-start)

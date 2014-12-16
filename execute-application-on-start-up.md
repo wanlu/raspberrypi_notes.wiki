@@ -9,3 +9,5 @@
 [Initial setup of the Raspberry Pi](http://pikiosk.tumblr.com/post/38721623944/setup-raspberry-ssh-overclock-static-ip)
 
 [creating a kiosk using the Raspberry pi](https://github.com/MobilityLab/TransitScreen/wiki/Raspberry-Pi)
+
+[Raspberry Pi Kiosk Screen Tutorial](https://www.danpurdy.co.uk/web-development/raspberry-pi-kiosk-screen-tutorial/)

@@ -7,3 +7,5 @@
 [beta epiphany-browser (Web Browser), comand line auto start?](http://raspberrypi.stackexchange.com/questions/14454/beta-epiphany-browser-web-browser-comand-line-auto-start)
 
 [Initial setup of the Raspberry Pi](http://pikiosk.tumblr.com/post/38721623944/setup-raspberry-ssh-overclock-static-ip)
+
+[creating a kiosk using the Raspberry pi](https://github.com/MobilityLab/TransitScreen/wiki/Raspberry-Pi)

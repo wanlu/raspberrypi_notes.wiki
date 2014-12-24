@@ -4,3 +4,5 @@ I'll take notes about Raspberry pi stuffs and write them down here!
 
 some useful websites:
 http://www.raspians.com/
+
+[Operating Systems Development Tutorial](http://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/)

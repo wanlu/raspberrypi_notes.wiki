@@ -7,4 +7,4 @@ http://www.raspians.com/
 
 [Operating Systems Development Tutorial](http://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/os/)
 
-[force the screen resolution](http://www.endlick.com/changing-the-screen-resolution-for-raspberry-pi-in-debian-wheezy/)
+[change the screen resolution](http://www.endlick.com/changing-the-screen-resolution-for-raspberry-pi-in-debian-wheezy/)
